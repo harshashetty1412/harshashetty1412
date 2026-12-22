@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Harsha Shetty 👋
 
-<!--
-**harshashetty1412/harshashetty1412** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Learning Programming
+- Interested in Software Development
+- Exploring Artificial Intelligence
+- Exploring Cybersecurity
+- Interested in building real-world projects
+
+## Skills
+- C Programming
+- Python (Learning)
+- Git & GitHub (Learning)
+
+## Interests
+- Software Development
+- Artificial Intelligence
+- Cybersecurity
+- Electronics & Robotics
+
+## My Goal
+To become a skilled developer
+and build useful technology projects.
+
+## Connect With Me
+GitHub: @harshashetty1412
